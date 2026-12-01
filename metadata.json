@@ -1,0 +1,6 @@
+{
+  "name": "Remix Lámina PDF — Conversor de Imágenes a PDF",
+  "description": "Convierte hasta 50 imágenes locales (JPG, PNG, WEBP) en un único documento PDF de máximo 4 páginas, 100% en tu navegador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
